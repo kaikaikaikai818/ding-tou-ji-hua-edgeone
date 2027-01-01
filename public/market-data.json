@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T01:26:24.206Z",
-  "lastAttemptAt": "2027-01-01T01:26:24.206Z",
+  "updatedAt": "2027-01-01T08:55:28.428Z",
+  "lastAttemptAt": "2027-01-01T08:55:28.428Z",
   "markets": {
     "399001": {
       "code": "399001",
@@ -16,7 +16,7 @@
         "level": "多投",
         "multiplier": 1.3,
         "metricLabel": "一年回撤 + 200日均线（宽基）",
-        "metricValue": "较一年高点 -35.9%，较均线 -22.2%",
+        "metricValue": "较一年高点 -35.9%，较均线 -22.1%",
         "reason": "宽基指数回撤较深，适合提高本次投入。"
       },
       "name": "深证成指",
@@ -175,9 +175,9 @@
     "^DJI": {
       "code": "DJI",
       "symbol": "^DJI",
-      "price": 49520.78,
-      "changePct": 31.391309100615178,
-      "timestamp": 1798752641000,
+      "price": 49520.8,
+      "changePct": 31.391362165736176,
+      "timestamp": 1798750800000,
       "source": "Yahoo Finance",
       "delayNote": "行情可能延迟；判断基于历史价格位置",
       "priceUnit": "点",
@@ -196,9 +196,9 @@
     "DJI": {
       "code": "DJI",
       "symbol": "^DJI",
-      "price": 49520.78,
-      "changePct": 31.391309100615178,
-      "timestamp": 1798752641000,
+      "price": 49520.8,
+      "changePct": 31.391362165736176,
+      "timestamp": 1798750800000,
       "source": "Yahoo Finance",
       "delayNote": "行情可能延迟；判断基于历史价格位置",
       "priceUnit": "点",
@@ -343,8 +343,8 @@
     "^RUT": {
       "code": "RUT",
       "symbol": "^RUT",
-      "price": 2621.4421,
-      "changePct": 29.32173531254472,
+      "price": 2621.442,
+      "changePct": 29.321730379315962,
       "timestamp": 1798752606000,
       "source": "Yahoo Finance",
       "delayNote": "行情可能延迟；判断基于历史价格位置",
@@ -364,8 +364,8 @@
     "RUT": {
       "code": "RUT",
       "symbol": "^RUT",
-      "price": 2621.4421,
-      "changePct": 29.32173531254472,
+      "price": 2621.442,
+      "changePct": 29.321730379315962,
       "timestamp": 1798752606000,
       "source": "Yahoo Finance",
       "delayNote": "行情可能延迟；判断基于历史价格位置",
@@ -386,7 +386,7 @@
       "code": "VIX",
       "symbol": "^VIX",
       "price": 17.69,
-      "changePct": 42.08835341365464,
+      "changePct": 34.01515151515153,
       "timestamp": 1798751701000,
       "source": "Yahoo Finance",
       "delayNote": "行情可能延迟；判断基于历史价格位置",
@@ -407,7 +407,7 @@
       "code": "VIX",
       "symbol": "^VIX",
       "price": 17.69,
-      "changePct": 42.08835341365464,
+      "changePct": 34.01515151515153,
       "timestamp": 1798751701000,
       "source": "Yahoo Finance",
       "delayNote": "行情可能延迟；判断基于历史价格位置",
@@ -698,7 +698,7 @@
         "level": "多投",
         "multiplier": 1.3,
         "metricLabel": "一年回撤 + 200日均线（宽基）",
-        "metricValue": "较一年高点 -14.9%，较均线 -7.1%",
+        "metricValue": "较一年高点 -14.9%，较均线 -7.0%",
         "reason": "宽基指数回撤较深，适合提高本次投入。"
       },
       "name": "上证指数",
@@ -719,7 +719,7 @@
         "level": "多投",
         "multiplier": 1.3,
         "metricLabel": "一年回撤 + 200日均线（宽基）",
-        "metricValue": "较一年高点 -14.9%，较均线 -7.1%",
+        "metricValue": "较一年高点 -14.9%，较均线 -7.0%",
         "reason": "宽基指数回撤较深，适合提高本次投入。"
       },
       "name": "上证指数",
@@ -740,7 +740,7 @@
         "level": "多投",
         "multiplier": 1.3,
         "metricLabel": "一年回撤 + 200日均线（宽基）",
-        "metricValue": "较一年高点 -35.9%，较均线 -22.2%",
+        "metricValue": "较一年高点 -35.9%，较均线 -22.1%",
         "reason": "宽基指数回撤较深，适合提高本次投入。"
       },
       "name": "深证成指",
@@ -937,7 +937,7 @@
         "level": "多投",
         "multiplier": 1.3,
         "metricLabel": "一年回撤 + 200日均线（宽基）",
-        "metricValue": "较一年高点 -18.6%，较均线 -7.3%",
+        "metricValue": "较一年高点 -18.6%，较均线 -7.2%",
         "reason": "宽基指数回撤较深，适合提高本次投入。"
       },
       "name": "恒生指数",
@@ -958,7 +958,7 @@
         "level": "多投",
         "multiplier": 1.3,
         "metricLabel": "一年回撤 + 200日均线（宽基）",
-        "metricValue": "较一年高点 -18.6%，较均线 -7.3%",
+        "metricValue": "较一年高点 -18.6%，较均线 -7.2%",
         "reason": "宽基指数回撤较深，适合提高本次投入。"
       },
       "name": "恒生指数",
@@ -979,7 +979,7 @@
         "level": "多投",
         "multiplier": 1.3,
         "metricLabel": "一年回撤 + 200日均线（宽基）",
-        "metricValue": "较一年高点 -18.8%，较均线 -5.9%",
+        "metricValue": "较一年高点 -18.8%，较均线 -5.8%",
         "reason": "宽基指数回撤较深，适合提高本次投入。"
       },
       "name": "恒生中国企业指数",
@@ -1000,7 +1000,7 @@
         "level": "多投",
         "multiplier": 1.3,
         "metricLabel": "一年回撤 + 200日均线（宽基）",
-        "metricValue": "较一年高点 -18.8%，较均线 -5.9%",
+        "metricValue": "较一年高点 -18.8%，较均线 -5.8%",
         "reason": "宽基指数回撤较深，适合提高本次投入。"
       },
       "name": "恒生中国企业指数",
@@ -1105,7 +1105,7 @@
         "level": "多投",
         "multiplier": 1.3,
         "metricLabel": "一年回撤 + 200日均线（宽基）",
-        "metricValue": "较一年高点 -22.1%，较均线 -8.2%",
+        "metricValue": "较一年高点 -22.1%，较均线 -8.3%",
         "reason": "宽基指数回撤较深，适合提高本次投入。"
       },
       "name": "台湾加权指数",
@@ -1126,7 +1126,7 @@
         "level": "多投",
         "multiplier": 1.3,
         "metricLabel": "一年回撤 + 200日均线（宽基）",
-        "metricValue": "较一年高点 -22.1%，较均线 -8.2%",
+        "metricValue": "较一年高点 -22.1%，较均线 -8.3%",
         "reason": "宽基指数回撤较深，适合提高本次投入。"
       },
       "name": "台湾加权指数",
@@ -1189,7 +1189,7 @@
         "level": "正常投",
         "multiplier": 1,
         "metricLabel": "一年回撤 + 200日均线（宽基）",
-        "metricValue": "较一年高点 -0.2%，较均线 3.5%",
+        "metricValue": "较一年高点 -0.2%，较均线 3.4%",
         "reason": "宽基指数没有出现明显极端位置，按基础比例投入。"
       },
       "name": "英国富时100",
@@ -1210,7 +1210,7 @@
         "level": "正常投",
         "multiplier": 1,
         "metricLabel": "一年回撤 + 200日均线（宽基）",
-        "metricValue": "较一年高点 -0.2%，较均线 3.5%",
+        "metricValue": "较一年高点 -0.2%，较均线 3.4%",
         "reason": "宽基指数没有出现明显极端位置，按基础比例投入。"
       },
       "name": "英国富时100",
@@ -1346,9 +1346,9 @@
     "^BSESN": {
       "code": "BSESN",
       "symbol": "^BSESN",
-      "price": 82115.24,
-      "changePct": 13.66963518680582,
-      "timestamp": 1798711942000,
+      "price": 82107.46,
+      "changePct": 14.20869053341881,
+      "timestamp": 1798792826000,
       "source": "Yahoo Finance",
       "delayNote": "行情可能延迟；判断基于历史价格位置",
       "priceUnit": "点",
@@ -1367,9 +1367,9 @@
     "BSESN": {
       "code": "BSESN",
       "symbol": "^BSESN",
-      "price": 82115.24,
-      "changePct": 13.66963518680582,
-      "timestamp": 1798711942000,
+      "price": 82107.46,
+      "changePct": 14.20869053341881,
+      "timestamp": 1798792826000,
       "source": "Yahoo Finance",
       "delayNote": "行情可能延迟；判断基于历史价格位置",
       "priceUnit": "点",
